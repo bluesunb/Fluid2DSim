@@ -1,0 +1,10 @@
+build/
+cmake_build-*/
+CMakeFiles/
+
+.vscode/
+.idea/
+.cache/
+.DS_Store
+
+.clangd
